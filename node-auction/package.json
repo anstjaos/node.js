@@ -10,7 +10,7 @@
   "author": "anstjaos",
   "license": "ISC",
   "devDependencies": {
-    "nodemon": "^2.0.20"
+    "nodemon": "^3.1.14"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
